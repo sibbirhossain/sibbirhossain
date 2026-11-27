@@ -18,7 +18,7 @@
     <td align="center"><h3>196</h3>citations<br/>(h-index 7, i10-index 7)</td>
     <td align="center"><h3>63</h3>citations of my graph-AI<br/>fraud paper in ~1 year</td>
     <td align="center"><h3>2</h3>open-source research<br/>systems with DOI releases</td>
-    <td align="center"><h3>~2000</h3>caregivers at the Medicaid agency<br/>where I build production systems</td>
+    <td align="center"><h3>~2,000</h3>caregivers at the Medicaid agency<br/>where I build production systems</td>
   </tr>
 </table>
 
@@ -32,16 +32,26 @@ What sets my work apart is that it spans **research, open-source software, and p
 
 | 📄 Research | 💻 Open-source engineering | 🏥 Production engineering |
 |---|---|---|
-| 8 peer-reviewed papers on graph AI for fraud, explainable credit risk, and Medicaid program integrity | Reproducible, tested, MIT-licensed systems that turn those papers into working software anyone can audit | Software Engineer at a New York Medicaid home-care agency (~900 caregivers): billing automation, EVV compliance, authorization workflows |
+| 8 peer-reviewed papers on graph AI for fraud, explainable credit risk, and Medicaid program integrity | Reproducible, tested, MIT-licensed systems that turn those papers into working software anyone can audit | Software Engineer at a New York Medicaid home-care agency (~2,000 caregivers): billing automation, EVV compliance, authorization workflows |
 
-### Why this problem matters
+---
+
+## 🇺🇸 Why this matters to the United States
+
+Payment fraud is a national problem, and the federal government is already treating machine learning as part of the answer:
 
 | Official source | Finding |
 |---|---|
+| U.S. Government Accountability Office ([GAO-24-105833](https://www.gao.gov/products/gao-24-105833)) | Federal programs lose an estimated **$233–$521 billion per year** to fraud |
+| CMS | Medicaid reported **$37.4 billion** in improper payments (FY2025) |
+| U.S. Treasury ([press release](https://home.treasury.gov/news/press-releases/jy2650)) | Machine-learning-driven processes helped prevent and recover **over $4 billion** in fraud and improper payments in FY2024, up from $652.7 million the year before |
 | Federal Trade Commission (2025) | Consumers reported **$12.5 billion** in fraud losses in 2024, up 25% in one year |
 | FBI Internet Crime Complaint Center (2024 report) | **$16.6 billion** in reported cybercrime losses, up 33% |
-| U.S. Government Accountability Office (GAO-24-105833) | Federal programs lose an estimated **$233–$521 billion per year** to fraud |
-| CMS | Medicaid reported **$37.4 billion** in improper payments (FY2025) |
+
+My work lines up with two federal mandates:
+
+- **[Payment Integrity Information Act of 2019](https://www.congress.gov/116/plaws/publ117/PLAW-116publ117.htm)** requires federal agencies to identify, reduce, and report improper payments. MedicaidGuard-XAI and FinGuard-XAI produce explainable, auditable risk scores built for exactly this kind of review.
+- **21st Century Cures Act §12006** requires Electronic Visit Verification for Medicaid home-care services in every state. My research is among the few open, reproducible efforts to model EVV data together with billing data.
 
 Fraud is increasingly **organized** (rings coordinating across cards, devices, and merchants) and **adaptive** (tactics no model has seen before). My work targets both.
 
@@ -54,6 +64,18 @@ My 2025 paper, *Detecting Financial Fraud in Real-Time Transactions Using Graph 
 **IEEE** (including *IEEE Transactions*) · **Elsevier** (*Expert Systems with Applications*) · **Springer** (*Cybersecurity*, *Quantum Machine Intelligence*) · **Wiley** (*Expert Systems*, *Concurrency and Computation*) · **ACM** · **MDPI**, plus graduate research at the **University of Sydney** and **Murdoch University**.
 
 📚 [See all citing work on Google Scholar](https://scholar.google.com/citations?user=MMJRxLEAAAAJ)
+
+---
+
+## ✅ Evidence at a glance
+
+| Claim | Where to verify |
+|---|---|
+| 8 peer-reviewed papers, 196 citations, h-index 7 | [Google Scholar](https://scholar.google.com/citations?user=MMJRxLEAAAAJ) · [ORCID](https://orcid.org/0009-0002-0795-4512) |
+| Graph-AI fraud paper cited 63 times, including in IEEE, Elsevier, Springer, Wiley, and ACM publications | [Citing articles](https://scholar.google.com/scholar?cites=15912567146315759162) |
+| Peer-reviewed Medicaid fraud and EVV framework (2026) | [DOI 10.32996/jcsts.2026.5.3.4](https://doi.org/10.32996/jcsts.2026.5.3.4) |
+| Open, archived, citable research software | [FinGuard-XAI DOI](https://doi.org/10.5281/zenodo.22869687) · [MedicaidGuard-XAI](https://github.com/sibbirhossain/medicaidguard-xai) |
+| Hands-on engineering in U.S. Medicaid payment operations | Software Engineer, 1st Aide Home Care, New York (2025–present) |
 
 ---
 
@@ -104,7 +126,7 @@ A five-layer explainable-AI architecture that balances predictive performance ag
 
 ## 🏥 Production engineering in U.S. Medicaid home care
 
-At 1st Aide Home Care (New York), I build the automation behind billing, compliance, and authorizations for an agency with about 900 caregivers:
+At 1st Aide Home Care (New York), I build the automation behind billing, compliance, and authorizations for an agency with about 2,000 caregivers:
 
 - **Authorization-change monitoring:** an n8n workflow that checks a managed-care health plan's provider portal every weekday and emails a report of changed authorizations
 - **Cross-platform reconciliation:** reports that cross-check health-plan authorizations against HHAeXchange records
@@ -130,6 +152,8 @@ This hands-on work is where my research questions come from.
 ---
 
 ## 🧭 Research agenda (next 3–5 years)
+
+My goal is to move explainable fraud detection from research into the hands of U.S. payment-integrity teams in banks, payment processors, state Medicaid agencies, and federal programs:
 
 - **Real-world validation:** publishing graph fraud-detection results on large public benchmarks, and on institutional data under data-use agreements
 - **Adaptive-adversary defense:** detection that stays reliable as fraudsters change tactics, including white-box attacks
