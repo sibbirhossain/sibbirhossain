@@ -18,7 +18,7 @@
     <td align="center"><h3>196</h3>citations<br/>(h-index 7, i10-index 7)</td>
     <td align="center"><h3>63</h3>citations of my graph-AI<br/>fraud paper in ~1 year</td>
     <td align="center"><h3>2</h3>open-source research<br/>systems with DOI releases</td>
-    <td align="center"><h3>~900</h3>caregivers at the Medicaid agency<br/>where I build production systems</td>
+    <td align="center"><h3>~2000</h3>caregivers at the Medicaid agency<br/>where I build production systems</td>
   </tr>
 </table>
 
