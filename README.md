@@ -4,10 +4,12 @@
 
 I build **explainable AI that detects financial and Medicaid fraud**, and the **production software** that keeps Medicaid billing running at a New York home care agency. My research and my engineering address the same problem: protecting payments that people and public programs depend on.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F3A5F?style=for-the-badge)](https://linkedin.com/in/mdsibbirhossain)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-1F3A5F?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MMJRxLEAAAAJ)
-[![ORCID](https://img.shields.io/badge/ORCID-1F3A5F?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-0795-4512)
-[![Email](https://img.shields.io/badge/Email-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdhossainsibbir@gmail.com)
+<p>
+  <a href="https://linkedin.com/in/mdsibbirhossain"><img src="assets/linkedin.svg" width="24%" alt="LinkedIn: connect with me"></a>
+  <a href="https://scholar.google.com/citations?user=MMJRxLEAAAAJ"><img src="assets/scholar.svg" width="24%" alt="Google Scholar: read my papers"></a>
+  <a href="https://orcid.org/0009-0002-0795-4512"><img src="assets/orcid.svg" width="24%" alt="ORCID: research record"></a>
+  <a href="mailto:mdhossainsibbir@gmail.com"><img src="assets/email.svg" width="24%" alt="Email: get in touch"></a>
+</p>
 
 | 8 | 196 | 7 | 2 |
 |:--:|:--:|:--:|:--:|
