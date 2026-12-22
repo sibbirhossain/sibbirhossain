@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="88" viewBox="0 0 280 88" role="img" aria-label="ORCID: Research record">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2F855A"/><stop offset="1" stop-color="#A3E635"/></linearGradient>
+<linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="2" y="2" width="276" height="84" rx="16"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.sheen{transform:translateX(-140px);animation:sweep 6s ease-in-out 1.2s infinite}
+.edge{stroke-dasharray:110 578;animation:run 6s linear 1.2s infinite}
+.icon{transform-box:fill-box;transform-origin:center;animation:pop 6s ease-in-out 1.2s infinite}
+.arrow{animation:nudge 6s ease-in-out 1.2s infinite}
+@keyframes sweep{0%{transform:translateX(-140px)}35%,100%{transform:translateX(320px)}}
+@keyframes run{to{stroke-dashoffset:-688}}
+@keyframes pop{0%,30%,100%{transform:scale(1)}12%{transform:scale(1.12)}}
+@keyframes nudge{0%,40%,100%{transform:translateX(0)}20%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){.sheen,.edge,.icon,.arrow{animation:none}}
+</style>
+<rect x="2" y="2" width="276" height="84" rx="16" fill="#111C2E" stroke="#2B3B55" stroke-width="2"/>
+<g clip-path="url(#c)"><rect class="sheen" y="0" width="120" height="88" fill="url(#s)"/></g>
+<rect class="edge" x="2" y="2" width="276" height="84" rx="16" fill="none" stroke="#A3E635" stroke-width="2.500" stroke-linecap="round"/>
+<g class="icon"><rect x="16" y="18" width="52" height="52" rx="13" fill="url(#g)"/><g transform="translate(24 26)"><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="32" height="24" rx="4"/><circle cx="12" cy="15" r="3.500"/><path d="M6.500 25c.5-3.500 2.500-5 5.500-5s5 1.500 5.500 5M23 14h6M23 21h6"/></g></g></g>
+<text x="82" y="41" font-size="21" font-weight="700" fill="#fff">ORCID</text>
+<text x="82" y="64" font-size="16" fill="#B6C2D4">Research record</text>
+<path class="arrow" d="M253 37l7 7-7 7" fill="none" stroke="#A3E635" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
